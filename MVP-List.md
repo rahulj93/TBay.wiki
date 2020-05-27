@@ -5,5 +5,8 @@
 
 ### 4. Product Listings
 ### 5. Shopping Cart
+  - Users can add items to shopping cart
 ### 6. Comments / Reviews
+  - Users can leave comments / reviews about products 
 ### 7. Search
+  - Users can search product listings 
