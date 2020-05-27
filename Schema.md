@@ -8,7 +8,7 @@
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key|
-|description|string|---|
+|description|string|not null|
 
 ### Cart_items
 | column name | data type | details |
