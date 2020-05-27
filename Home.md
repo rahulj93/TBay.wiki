@@ -6,4 +6,4 @@ Design Documents:
 * [Schema](https://github.com/rahulj93/Full-Stack-App-Clone/wiki/Schema)
 * [Sample State](https://github.com/rahulj93/Full-Stack-App-Clone/wiki/Sample-State)
 * [Backend Routes](https://github.com/rahulj93/Full-Stack-App-Clone/wiki/Backend-Routes)
-* [Frontend Routes](https://github.com/rahulj93/Full-Stack-App-Clone/wiki/Frontend-Routes)
+* [Frontend Routes and Components](https://github.com/rahulj93/Full-Stack-App-Clone/wiki/Frontend-Routes)
