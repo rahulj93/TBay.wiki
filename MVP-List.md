@@ -4,6 +4,8 @@
 ### 3. Hosting on Heroku
 
 ### 4. Product Listings
+  - Users can browse through products 
+  - Listed details include image, price, description, and comments/reviews) 
 ### 5. Shopping Cart
   - Users can add items to shopping cart
 ### 6. Comments / Reviews
