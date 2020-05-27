@@ -20,4 +20,5 @@
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key|
-|---|---|---|
+|review|text|---|
+|reviewer_id|integer|---|
