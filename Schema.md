@@ -10,7 +10,7 @@
 | id | integer | not null, primary key|
 |---|---|---|
 
-### Carts
+### Cart_items
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key|
