@@ -11,3 +11,8 @@
 ### cart items
 
 ### reviews
+
+- GET
+- POST 
+- PATCH 
+- DELETE
