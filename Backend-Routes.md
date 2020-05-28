@@ -13,6 +13,7 @@
 ### reviews
 
 - GET /api/reviews
+- GET /api/reviews/:id
 - POST /api/reviews
 - PATCH /api/reviews/:id 
 - DELETE /api/reviews/:id
