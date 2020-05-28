@@ -10,8 +10,6 @@
 
 ### products
 
-### cart items
-
 ### reviews
 
 - GET /api/reviews
