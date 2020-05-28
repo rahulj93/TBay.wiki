@@ -5,6 +5,8 @@
 ## API Endpoints
 
 ### users
+- GET /api/users
+- POST /api/users
 
 ### products
 
