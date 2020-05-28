@@ -12,7 +12,7 @@
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key|
-|description|string|not null|
+|description|text|not null|
 |price|integer|not null|
 
 ### Cart_items
@@ -25,6 +25,6 @@
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key|
-|review|string|not null|
+|review|text|not null|
 |reviewer_id|integer|not null|
 |product_id|integer|not null|
