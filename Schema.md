@@ -14,6 +14,8 @@
 | id | integer | not null, primary key|
 |description|text|not null|
 |price|integer|not null|
+|seller_id| integer | not null|
+|customer_id| integer | |
 
 ### Cart_items
 | column name | data type | details |
