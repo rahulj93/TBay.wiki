@@ -9,6 +9,9 @@
          password_digest:
          created_at: 
          updated_at: 
+
+         itemsListed: [1]
+         cartItems: [2,3]
          },
      2: {
          id: 2,
@@ -17,6 +20,9 @@
          password_digest:
          created_at: 
          updated_at: 
+
+         itemsListed: [2]
+         cartItems: [1,4]
          },
      }, 
     products: {
@@ -34,6 +40,20 @@
          seller_id: 
          customer_id: 
          },
+     3: {
+         id: 3,
+         description: "Product #3"
+         price: 
+         seller_id: 
+         customer_id: 
+         },
+     4: {
+         id: 4,
+         description: "Product #4"
+         price: 
+         seller_id: 
+         customer_id: 
+         }
      }, 
     reviews: {
      1: {
