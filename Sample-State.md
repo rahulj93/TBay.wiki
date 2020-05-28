@@ -12,6 +12,7 @@
 
          itemsListed: [1]
          cartItems: [2,3]
+         authoredReviews: [2]
          },
      2: {
          id: 2,
@@ -23,7 +24,8 @@
 
          itemsListed: [2]
          cartItems: [1,4]
-         },
+         authoredReviews: [1]
+         }
      }, 
     products: {
      1: {
@@ -67,7 +69,7 @@
          review: "Review #2"
          reviewer_id: 2
          product_id: 1
-         },
+         }
      } 
   }, 
 
