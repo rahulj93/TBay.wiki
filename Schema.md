@@ -17,7 +17,7 @@
 |seller_id| integer | not null|
 |customer_id| integer | |
 
-### Cart_items
+### Cart_items (this should be a joins table between products and users)
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key|
