@@ -7,8 +7,8 @@
   - Users can browse through products 
   - Listed details include image, price, description, and comments/reviews) 
 ### 5. Shopping Cart
-  - Users can add items to shopping cart
+  - Logged in users can add items to shopping cart
 ### 6. Comments / Reviews
-  - Users can leave comments / reviews about products 
+  - Logged in users can leave comments / reviews about products 
 ### 7. Search
   - Users can search product listings 
