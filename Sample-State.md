@@ -5,10 +5,7 @@
      1: {
          id: 1,
          username: "Shopper #1"
-         session_token: 
-         password_digest:
          created_at: 
-         updated_at: 
 
          itemsListed: [1]
          cartItems: [2,3]
@@ -17,10 +14,7 @@
      2: {
          id: 2,
          username: "Shopper #2"
-         session_token: 
-         password_digest:
          created_at: 
-         updated_at: 
 
          itemsListed: [2]
          cartItems: [1,4]
